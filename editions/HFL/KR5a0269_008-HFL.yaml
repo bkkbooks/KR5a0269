@@ -1,0 +1,26 @@
+canonical_identifier: bkk:krp/KR5a0269/HFL/v1/juan/8
+seq: 8
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 修眞十書玉隆集卷之三十六
+  hash: sha256:a46d7f5374abfb59110db9f178fe8a4dd4e565d6eaa97393772a11d18e1e9c08
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR5a0269_HFL_008-001a, image: hfl/0128/0128-066.png}
+metadata:
+  title: 修真十書玉隆集
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+  date: '2015-08-28 23:44:05.352541'
+  source:
+    repository: kanripo
+    path: KR5a0269/KR5a0269_008.txt
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+hash: sha256:dfb490ee840eb6a954a299b9ea3b1523315a0877fbae7bf1f6337936a73d4e52

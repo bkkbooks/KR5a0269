@@ -1,0 +1,76 @@
+canonical_identifier: bkk:krp/KR5a0269/HFL/v1/markers/2
+seq: 2
+markers:
+  front: []
+  body:
+  - {type: 'kr:newline', offset: 0, content: '
+
+      ', id: KR5a0269_HFL_002-bkkkrnewl1}
+  - {type: line-break, offset: 0, content: '', id: KR5a0269_HFL_002-001a01}
+  - {type: indent, offset: 12, content: 　, id: KR5a0269_HFL_002-bkkind1}
+  - {type: 'kr:newline', offset: 12, content: '
+
+      ', id: KR5a0269_HFL_002-bkkkrnewl2}
+  - {type: 'kr:newline', offset: 12, content: '
+
+      ', id: KR5a0269_HFL_002-bkkkrnewl3}
+  - {type: 'kr:newline', offset: 12, content: '
+
+      ', id: KR5a0269_HFL_002-bkkkrnewl4}
+  - {type: 'kr:newline', offset: 12, content: '
+
+      ', id: KR5a0269_HFL_002-bkkkrnewl5}
+  - {type: 'kr:newline', offset: 12, content: '
+
+      ', id: KR5a0269_HFL_002-bkkkrnewl6}
+  - {type: 'kr:newline', offset: 12, content: '
+
+      ', id: KR5a0269_HFL_002-bkkkrnewl7}
+  - {type: 'kr:newline', offset: 12, content: '
+
+      ', id: KR5a0269_HFL_002-bkkkrnewl8}
+  - {type: 'kr:newline', offset: 12, content: '
+
+      ', id: KR5a0269_HFL_002-bkkkrnewl9}
+  - {type: 'kr:newline', offset: 12, content: '
+
+      ', id: KR5a0269_HFL_002-bkkkrnewl10}
+  - {type: 'kr:newline', offset: 12, content: '
+
+      ', id: KR5a0269_HFL_002-bkkkrnewl11}
+  - {type: page-break, offset: 12, content: '', id: KR5a0269_HFL_002-001b, image: hfl/0127/0127-141.png}
+  - {type: 'kr:newline', offset: 12, content: '
+
+      ', id: KR5a0269_HFL_002-bkkkrnewl12}
+  - {type: 'kr:newline', offset: 12, content: '
+
+      ', id: KR5a0269_HFL_002-bkkkrnewl13}
+  - {type: 'kr:newline', offset: 12, content: '
+
+      ', id: KR5a0269_HFL_002-bkkkrnewl14}
+  - {type: 'kr:newline', offset: 12, content: '
+
+      ', id: KR5a0269_HFL_002-bkkkrnewl15}
+  - {type: 'kr:newline', offset: 12, content: '
+
+      ', id: KR5a0269_HFL_002-bkkkrnewl16}
+  - {type: 'kr:newline', offset: 12, content: '
+
+      ', id: KR5a0269_HFL_002-bkkkrnewl17}
+  - {type: 'kr:newline', offset: 12, content: '
+
+      ', id: KR5a0269_HFL_002-bkkkrnewl18}
+  - {type: 'kr:newline', offset: 12, content: '
+
+      ', id: KR5a0269_HFL_002-bkkkrnewl19}
+  - {type: 'kr:newline', offset: 12, content: '
+
+      ', id: KR5a0269_HFL_002-bkkkrnewl20}
+  - {type: 'kr:newline', offset: 12, content: '
+
+      ', id: KR5a0269_HFL_002-bkkkrnewl21}
+  - {type: 'kr:newline', offset: 12, content: '
+
+      ', id: KR5a0269_HFL_002-bkkkrnewl22}
+  back: []
+hash: sha256:f3b50e045a3b049cbaf1fbb635fb21a3eca4847ab794a85b8e851f6cd7d62341

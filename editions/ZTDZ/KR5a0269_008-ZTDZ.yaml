@@ -1,0 +1,26 @@
+canonical_identifier: bkk:krp/KR5a0269/ZTDZ/v1/juan/8
+seq: 8
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 修眞十書玉隆集卷之三十六
+  hash: sha256:a46d7f5374abfb59110db9f178fe8a4dd4e565d6eaa97393772a11d18e1e9c08
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR5a0269_SJB_008-040772a, image: sjb/04/040772a.png}
+metadata:
+  title: 修真十書玉隆集
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+  date: '2015-08-28 23:44:05.352541'
+  source:
+    repository: kanripo
+    path: KR5a0269/KR5a0269_008.txt
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+hash: sha256:6b58fde1daf38b150ec58a35761c51339b6a6f43fd44785b9665d2dce64cb7cd
