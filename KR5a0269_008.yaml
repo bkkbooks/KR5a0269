@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 修真十書玉隆集卷之三十六
-  hash: sha256:65f22462faf26d973c7d8194e79e286d3add4b0a7bebab52aa94fca3d3c49178
+  text: 修眞十書玉隆集卷之三十六
+  hash: sha256:a46d7f5374abfb59110db9f178fe8a4dd4e565d6eaa97393772a11d18e1e9c08
   markers:
   - {type: page-break, offset: 0, content: '', id: KR5a0269_HFL_008-001a, image: hfl/0128/0128-066.png}
 metadata:
@@ -23,4 +23,4 @@ metadata:
     YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
     HFL: http://img.kanripo.org/daoist/ztdz/
     WYG: http://img.kanripo.org/general/skqs/wyg/
-hash: sha256:da36abc18359bae6d6f2d5896848e7b60a24e6a4bc16f91df26b7c971ee0860b
+hash: sha256:309900d111747330df13727e14c86416632dd44180b09beadcf1f478eb448817
